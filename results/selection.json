@@ -1,0 +1,5 @@
+{
+  "selected_lambda": 1000.0,
+  "validation_accuracy": 0.3198333333333333,
+  "tuning_seed": 42
+}
