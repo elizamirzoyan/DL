@@ -1,0 +1,26 @@
+data:
+  root: ./data
+  num_tasks: 5
+  classes_per_task: 2
+  val_fraction: 0.1
+  split_seed: 2026
+  train_per_class: 1500  # fixed stratified subsample, drawn only after validation split
+model:
+  conv1: 8
+  conv2: 16
+  fc1: 32
+train:
+  epochs: 3
+  batch_size: 128
+  lr: 0.001
+  cpu_threads: 4
+ewc:
+  lambdas: [10, 100, 1000, 10000]
+  fisher_samples: 256
+  fisher_batch_size: 16
+  tuning_seed: 42
+replay:
+  buffer_size: 200
+  mix_ratio: 0.5
+  ablation_sizes: [50, 500]
+seeds: [42, 123]
