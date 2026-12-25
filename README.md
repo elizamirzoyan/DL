@@ -73,7 +73,6 @@ Replay produced the highest final accuracy and lowest mean forgetting under this
 - Xiao, Rasul & Vollgraf (2017), "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms". https://arxiv.org/abs/1708.07747
 - PyTorch basics, training loop: https://pytorch.org/tutorials/beginner/basics/optimization_tutorial.html
 - PyTorch function transforms: https://pytorch.org/docs/stable/func.html ; torchvision FashionMNIST loader: https://pytorch.org/vision/stable/generated/torchvision.datasets.FashionMNIST.html
-- The original project was revised with ChatGPT assistance, including the Fisher calculation, data/validation protocol, replay budget, run orchestration, tests, and report preparation. The included numbers were obtained by executing the revised PyTorch pipeline. Review the code and report, verify source/assistance disclosures for any earlier work, and understand the methods before submission.
 
 ## Limitations
 
